@@ -1935,3 +1935,13 @@ section,
 :root[data-theme="dark"] .glightbox-clean .gslide-title { color: #ffffff; }
 :root[data-theme="dark"] .glightbox-clean .gslide-desc { color: #f0f0f0; }
 .glightbox-mobile .glightbox-container .gslide-desc { color: #f0f0f0; }
+
+/* Certifications : captures OpenClassrooms, Unity et tableau de bord TryHackMe */
+.certifications .cert-shot { display: block; margin: 0 0 16px; }
+.certifications .cert-shot img { width: 100%; height: auto; border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%); border-radius: 10px; cursor: zoom-in; }
+.certifications .cert-dash-badges img { max-width: 100%; height: auto; border-radius: 10px; background: #fff; }
+.certifications .cert-dash { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; margin-bottom: 18px; }
+.certifications .cert-dash img { width: 100%; height: auto; display: block; background: #fff; border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%); border-radius: 8px; }
+.certifications .cert-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
+.certifications .cert-gallery img { width: 100%; height: auto; border-radius: 10px; }
+.certifications .cert-open > .cert-body > .cert-cat { margin-bottom: 4px; }
