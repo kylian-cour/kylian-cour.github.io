@@ -87,7 +87,7 @@
  "Information :": "Information:",
  "toutes les informations visibles sur ces captures d’écran sont fausses. Ce sont des exemples et des tests réalisés pendant le développement.": "all the information visible in these screenshots is fake. It consists of examples and tests carried out during development.",
  "Cliquez sur une image pour l’agrandir et lire sa légende.": "Click an image to enlarge it and read its caption.",
- "Formations en ligne suivies en complément du BTS :": "Online courses taken alongside the BTS:",
+ "Formations et projets suivis en complément du BTS :": "Courses and projects taken alongside the BTS:",
  "re": "st",
  "année": "year",
  "e": "nd",
@@ -134,15 +134,15 @@
  "JavaScript est indispensable pour devenir développeur Full-Stack, mon objectif.": "JavaScript is essential to become a Full-Stack developer, which is my goal.",
  "Permettra de rendre les interfaces plus dynamiques, par exemple l’ajout et la suppression de lignes produit dans le formulaire de demande d’achat du CRM.": "Will make interfaces more dynamic, for example adding and removing product lines in the CRM’s purchase request form.",
  "Renforce le développement web abordé en SLAM.": "Strengthens the web development covered in SLAM.",
- "49 salles terminées": "49 rooms completed",
+ "21 salles terminées": "21 rooms completed",
  "TryHackMe est une plateforme d’apprentissage de la cybersécurité par la pratique : chaque « salle » propose un cours et des exercices dans un environnement virtuel.": "TryHackMe is a hands-on cybersecurity learning platform: each “room” offers a lesson and exercises in a virtual environment.",
  "Badges obtenus :": "Badges earned:",
  "thèmes travaillés": "topics covered",
  "Réseau, Linux et Windows (Networking, Linux…)": "Networking, Linux and Windows (Networking, Linux…)",
- "Cryptographie et attaques sur les mots de passe (CyberChef, Hydra)": "Cryptography and password attacks (CyberChef, Hydra)",
- "Sécurité web : OWASP Top 10, injections SQL, tests d’intrusion guidés": "Web security: OWASP Top 10, SQL injections, guided penetration tests",
+ "Cryptographie et attaques sur les mots de passe (Cryptography, Hydra)": "Cryptography and password attacks (Cryptography, Hydra)",
+ "Sécurité web : OWASP Top 10, injections SQL": "Web security: OWASP Top 10, SQL injections",
  "Programmation Python et bases du DevSecOps": "Python programming and DevSecOps basics",
- "Supervision et détection d’incidents (Splunk, Wazuh, SOC)": "Monitoring and incident detection (Splunk, Wazuh, SOC)",
+ "Supervision et détection d’incidents": "Monitoring and incident detection",
  "Compléter mes compétences en réseau et en sécurité, un domaine plutôt orienté SISR alors que je suis en SLAM, pour être plus polyvalent.": "To complement my skills in networking and security, a field more oriented towards SISR while I’m in SLAM, so I can be more versatile.",
  "Les salles sur l’OWASP Top 10 et les injections SQL m’aident à repérer les failles courantes à éviter dans une application comme mon CRM.": "The rooms on the OWASP Top 10 and SQL injections help me spot common flaws to avoid in an application like my CRM.",
  "Complète ce qui est vu en cours de SLAM, en m’appuyant sur mes bases en réseau du Bac Pro SN (option RISC).": "Complements what is covered in SLAM classes, building on my networking foundations from the Bac Pro SN (RISC option).",
@@ -174,12 +174,17 @@
  "Projets de Kylian Couroussé : développement d’un CRM lors du stage de BTS SIO chez ISP-Conseil.": "Projects by Kylian Couroussé: development of a CRM during the BTS SIO internship at ISP-Conseil.",
  "Certifications et formations en ligne de Kylian Couroussé : OpenClassrooms et TryHackMe.": "Certifications and online courses by Kylian Couroussé: OpenClassrooms and TryHackMe.",
  "Contacter Kylian Couroussé : téléphone, e-mail ou formulaire de contact.": "Contact Kylian Couroussé: phone, email or contact form.",
+ "Développement · Création d’un jeu": "Development · Game creation",
+ "Projet réalisé": "Project completed",
+ "Unity est un moteur de jeu vidéo qui permet de créer des jeux en 2D et en 3D. On y assemble des scènes et des objets, puis on programme leur comportement avec des scripts en C#. En première année de BTS, j’ai utilisé Unity pour créer un jeu.": "Unity is a video game engine used to create 2D and 3D games. You assemble scenes and objects, then program their behaviour with C# scripts. In the first year of my BTS, I used Unity to create a game.",
+ "Tableau de bord des salles terminées :": "Dashboard of completed rooms:",
+ "Badges TryHackMe : Platinum League, SOC Level-Up, 3 Million Legend, First Four": "TryHackMe badges: Platinum League, SOC Level-Up, 3 Million Legend, First Four",
  "Envoi en cours…": "Sending…",
  "Votre message a bien été envoyé. Merci !": "Your message has been sent. Thank you!",
  "Envoyer": "Send",
  "– Tous droits réservés": "– All rights reserved"
 };
-  var PREFIX = [["Agrandir : ", "Enlarge: "], ["Capture d’écran du CRM : ", "CRM screenshot: "]];
+  var PREFIX = [["Capture du cours : ", "Course screenshot: "], ["Agrandir : ", "Enlarge: "], ["Capture d’écran du CRM : ", "CRM screenshot: "]];
   var ATTRS = ['placeholder', 'aria-label', 'title', 'alt', 'data-title', 'data-description'];
   var root = document.documentElement;
   var btn = document.getElementById('lang-toggle');
