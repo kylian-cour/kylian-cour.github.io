@@ -1928,3 +1928,10 @@ section,
   font-size: 14px;
   font-weight: 700;
 }
+
+/* Lightbox (galerie projet) : légende lisible en mode clair et sombre */
+.glightbox-clean .gslide-desc { color: #333; font-size: 0.95em; }
+:root[data-theme="dark"] .glightbox-clean .gslide-description { background: #121212; }
+:root[data-theme="dark"] .glightbox-clean .gslide-title { color: #ffffff; }
+:root[data-theme="dark"] .glightbox-clean .gslide-desc { color: #f0f0f0; }
+.glightbox-mobile .glightbox-container .gslide-desc { color: #f0f0f0; }
