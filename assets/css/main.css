@@ -1945,3 +1945,15 @@ section,
 .certifications .cert-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
 .certifications .cert-gallery img { width: 100%; height: auto; border-radius: 10px; }
 .certifications .cert-open > .cert-body > .cert-cat { margin-bottom: 4px; }
+
+/* Lightbox : table des matières des cours OpenClassrooms */
+.toc-source { display: none; }
+.glightbox-clean .gslide-description .gdesc-inner { max-height: 40vh; overflow-y: auto; }
+.gslide-desc .toc-head { font-weight: 700; margin: 0 0 4px; }
+.gslide-desc .toc-part { font-weight: 700; margin: 12px 0 4px; line-height: 1.3; }
+.gslide-desc .toc-part small { display: block; font-size: 0.72em; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; opacity: 0.7; }
+.gslide-desc .toc-list { list-style: none; margin: 0; padding: 0; }
+.gslide-desc .toc-list li { position: relative; padding-left: 1.5em; margin: 3px 0; }
+.gslide-desc .toc-list li::before { content: "✓"; position: absolute; left: 0; color: #2e7d32; font-weight: 700; }
+:root[data-theme="dark"] .gslide-desc .toc-list li::before { color: #66bb6a; }
+.glightbox-mobile .glightbox-container .gslide-description .gdesc-inner { max-height: 45vh; }
