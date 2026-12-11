@@ -256,6 +256,8 @@
  "Construire un environnement numérique": "Build a digital environment",
  "Niveau 1": "Level 1",
  "Niveau 2": "Level 2",
+ "Information :": "Information:",
+ "cette partie est en attente d’images. Les captures d’écran du jeu seront ajoutées prochainement.": "this section is awaiting images. Screenshots of the game will be added soon.",
  "Envoi en cours…": "Sending…",
  "Votre message a bien été envoyé. Merci !": "Your message has been sent. Thank you!",
  "Envoyer": "Send",
