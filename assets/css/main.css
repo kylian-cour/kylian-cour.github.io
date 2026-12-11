@@ -1964,6 +1964,6 @@ section,
 .gslide-desc .toc-level { margin-left: 0.5em; opacity: 0.75; white-space: nowrap; }
 .gslide-desc .toc-level::before { content: "· "; }
 
-/* Encart d'information (ex. section en attente d'images) : même bleu que les encadrés « Pourquoi ce choix » */
-.certifications .cert-info { display: flex; gap: 10px; align-items: flex-start; margin: 16px 0 0; padding: 14px 18px; border-radius: 10px; background: color-mix(in srgb, var(--accent-color), transparent 94%); }
+/* Encart d'information (ex. section en attente d'images) : même style que l'encart de la partie Projets */
+.certifications .cert-info { display: flex; gap: 8px; align-items: flex-start; margin: 16px 0 0; padding: 10px 14px; border-left: 4px solid var(--accent-color); border-radius: 6px; background: color-mix(in srgb, var(--accent-color), transparent 92%); }
 .certifications .cert-info i { color: var(--accent-color); font-size: 1.1rem; line-height: 1.5; }
