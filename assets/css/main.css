@@ -1957,3 +1957,9 @@ section,
 .gslide-desc .toc-list li::before { content: "✓"; position: absolute; left: 0; color: #2e7d32; font-weight: 700; }
 :root[data-theme="dark"] .gslide-desc .toc-list li::before { color: #66bb6a; }
 .glightbox-mobile .glightbox-container .gslide-description .gdesc-inner { max-height: 45vh; }
+
+/* Onglet Autre : certification Pix */
+.certifications .cert-shot-portrait { max-width: 360px; }
+.certifications .cert-title-static { margin: 0 0 4px; font-size: 1.1rem; }
+.gslide-desc .toc-level { margin-left: 0.5em; opacity: 0.75; white-space: nowrap; }
+.gslide-desc .toc-level::before { content: "· "; }
