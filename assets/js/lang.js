@@ -258,6 +258,26 @@
  "Niveau 2": "Level 2",
  "Information :": "Information:",
  "cette partie est en attente d’images. Les captures d’écran du jeu seront ajoutées prochainement.": "this section is awaiting images. Screenshots of the game will be added soon.",
+ "Compétences techniques :": "Technical skills:",
+ "Qualités personnelles :": "Personal qualities:",
+ "Utilisation d’un terminal de préparation de commandes": "Using an order-picking terminal",
+ "Gestion des stocks et des ruptures": "Stock and stock-out management",
+ "Contrôle qualité des produits": "Product quality control",
+ "Respect de la chaîne du froid": "Compliance with the cold chain",
+ "Gestion des priorités et des délais": "Managing priorities and deadlines",
+ "Esprit d’équipe": "Team spirit",
+ "Dynamisme et polyvalence": "Dynamism and versatility",
+ "Rapidité et efficacité": "Speed and efficiency",
+ "Mai 2026 - Juin 2026 (7 semaines) · Première année de BTS": "May 2026 - June 2026 (7 weeks) · First year of BTS",
+ "Maintenance informatique et développement web. Participation au développement d’un CRM interne (gestion des stocks, achats, commandes, réceptions et base de données).": "IT maintenance and web development. Took part in the development of an internal CRM (stock, purchasing, orders, receipts and database management).",
+ "Maintenance informatique": "IT maintenance",
+ "Développement web": "Web development",
+ "Gestion de bases de données": "Database management",
+ "Autonomie et organisation": "Autonomy and organisation",
+ "Data analyste": "Data analyst",
+ "Administrateur de bases de données": "Database administrator",
+ "Développeur": "Developer",
+ "En étude pour devenir data analyste - administrateur de bases de données.": "Studying to become a data analyst - database administrator.",
  "Envoi en cours…": "Sending…",
  "Votre message a bien été envoyé. Merci !": "Your message has been sent. Thank you!",
  "Envoyer": "Send",
@@ -325,7 +345,10 @@
     if (metaDesc) metaDesc.setAttribute('content', (en && tr(frDesc)) || frDesc);
     root.lang = en ? 'en' : 'fr';
     if (typedEl) {
-      var items = (en && tr(frTyped)) || frTyped;
+      var items = frTyped;
+      if (en) {
+        items = tr(frTyped) || frTyped.split(',').map(function (s) { return tr(s.trim()) || s.trim(); }).join(',');
+      }
       typedEl.setAttribute('data-typed-items', items);
       restartTyped(items);
     }
