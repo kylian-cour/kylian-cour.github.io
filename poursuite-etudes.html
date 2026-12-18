@@ -35,6 +35,26 @@
   * Author: BootstrapMade.com
   * License: https://bootstrapmade.com/license/
   ======================================================== -->
+  <style>
+    /* Page Poursuite d’études (styles propres à cette page) */
+    .next-step .next-step-lead { background: color-mix(in srgb, var(--accent-color), transparent 92%); border-left: 4px solid var(--accent-color); border-radius: 8px; padding: 18px 22px; font-size: 1.1rem; }
+    .next-step .next-step-lead p { margin: 0; }
+    .next-step .next-step-card { height: 100%; background: var(--surface-color); border-radius: 12px; padding: 26px 24px; text-align: center; box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08); }
+    .next-step .next-step-card i { display: inline-block; font-size: 2.4rem; line-height: 1; color: var(--accent-color); }
+    .next-step .next-step-card h4 { font-size: 1.15rem; font-weight: 700; margin: 12px 0 8px; color: var(--heading-color); }
+    .next-step .next-step-card p { margin: 0; }
+    .next-step .next-step-box { height: 100%; background: var(--surface-color); border-radius: 12px; padding: 26px 28px; box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08); }
+    .next-step .next-step-box h3 { font-size: 1.2rem; font-weight: 700; margin: 0 0 10px; color: var(--heading-color); }
+    .next-step .next-step-box h3:not(:first-child) { margin-top: 22px; }
+    .next-step .next-step-box ul { margin: 0; padding-left: 20px; }
+    .next-step .next-step-box li { margin-bottom: 8px; }
+    .next-step .next-step-cta { margin-top: 36px; }
+    .next-step .next-step-cta p { font-size: 1.1rem; font-weight: 500; margin-bottom: 16px; color: var(--heading-color); }
+    /* Boutons : même style que « Télécharger mon CV » de l’accueil */
+    .next-step .btn-next-step { display: inline-flex; align-items: center; gap: 10px; margin: 6px 8px; padding: 12px 32px; border-radius: 50px; background: var(--accent-color); color: var(--contrast-color); font-family: var(--nav-font); font-weight: 500; font-size: 16px; text-decoration: none; box-shadow: 0 6px 18px color-mix(in srgb, var(--accent-color), transparent 70%); transition: 0.3s; }
+    .next-step .btn-next-step i { font-size: 20px; line-height: 0; }
+    .next-step .btn-next-step:hover { color: var(--contrast-color); background: color-mix(in srgb, var(--accent-color), #000 15%); transform: translateY(-2px); }
+  </style>
 </head>
 
 <body class="next-step-page">
@@ -133,8 +153,14 @@
 
         <div class="next-step-cta text-center" data-aos="fade-up">
           <p>Vous avez une alternance à proposer ? Contactez-moi.</p>
-          <a href="contact.html" class="btn-next-step">Me contacter</a>
-          <a href="assets/CV_COUROUSSE_Kylian.pdf" class="btn-next-step btn-outline" download="CV_COUROUSSE_Kylian.pdf">Télécharger mon CV</a>
+          <a href="contact.html" class="btn-next-step">
+            <i class="bi bi-envelope"></i>
+            <span>Me contacter</span>
+          </a>
+          <a href="assets/CV_COUROUSSE_Kylian.pdf" class="btn-next-step" download="CV_COUROUSSE_Kylian.pdf">
+            <i class="bi bi-download"></i>
+            <span>Télécharger mon CV</span>
+          </a>
         </div>
 
       </div>
